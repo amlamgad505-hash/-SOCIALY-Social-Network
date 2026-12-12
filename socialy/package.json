@@ -1,0 +1,1 @@
+{ "name": "socialy-tests", "private": true, "description": "Optional: only needed for tests/ui_test.js", "devDependencies": { "jsdom": "^25.0.0" } }
